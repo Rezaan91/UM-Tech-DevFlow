@@ -1,0 +1,32 @@
+{
+  "name": "um-tech-devflow",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.23.1",
+    "axios": "^1.7.2",
+    "react-syntax-highlighter": "^15.5.0",
+    "react-diff-viewer-continued": "^3.4.0",
+    "@uiw/react-codemirror": "^4.23.0",
+    "@codemirror/lang-javascript": "^6.2.2",
+    "@codemirror/lang-python": "^6.1.6",
+    "@codemirror/lang-java": "^6.0.1",
+    "@codemirror/theme-one-dark": "^6.1.2",
+    "react-hot-toast": "^2.4.1",
+    "lucide-react": "^0.395.0",
+    "date-fns": "^3.6.0",
+    "react-scripts": "5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test"
+  },
+  "browserslist": {
+    "production": [">0.2%", "not dead", "not op_mini all"],
+    "development": ["last 1 chrome version", "last 1 firefox version"]
+  },
+  "proxy": "http://localhost:8000"
+}
